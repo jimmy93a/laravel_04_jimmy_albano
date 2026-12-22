@@ -1,0 +1,160 @@
+
+:root{
+    --bg-white: rgb(230, 230, 230);
+    --bg-orange: rgb(231, 79, 1);
+    --bg-black: rgb(12, 12, 15);
+    --bg-light-orange: rgb(251, 98, 0);
+}
+
+body{
+    background-color: var(--bg-black);
+}
+
+
+h1{
+    color: var(--bg-white);
+}
+
+.orange-text{
+    color: var(--bg-light-orange);
+}
+
+.white-text{
+    color: var(--bg-white);
+}
+
+p{
+    color: var(--bg-white);
+    font-size: 1.5rem;
+}
+
+.bg-dark{
+    background-color: var(--bg-black)!important;
+    border-bottom: 2px solid var(--bg-light-orange);
+}
+
+.bgimage{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),  url('../../public/img/sfondo2.webp') ;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.img_custom{
+    height: 250px;
+    object-position: center;
+    border-radius: 4px 4px 0px 0px;
+
+}
+
+.card-body{
+    background-color: var(--bg-black)!important;
+    color: var(--bg-white)!important;
+    border-radius: 0px 0px 4px 4px;
+}
+
+.card{
+    border: 2px solid var(--bg-orange);
+}
+
+.btn{
+
+    color: var(--bg-black);
+    background: var(--bg-light-orange);
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+    font-size: 1rem;
+    font-weight: 600;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--bg-white);
+
+}
+
+.btn:hover{
+    background: var(--bg-orange);
+    color: var(--bg-black);
+    border: 2px solid var(--bg-white);
+
+
+}
+
+
+
+.imgProfilo {
+  width: 65%;      
+  max-width: 100%;   
+  height: auto;
+  display: block;
+}
+
+
+.br{
+    border: 2px solid red;
+}
+
+.custom-logo{
+    width: 50px;
+    height: 40px;
+}
+
+.card_logo_custom_empty{
+
+    padding: 10px;
+    color: var(--bg-white);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+.card_logo_custom{
+
+    padding: 10px;
+    color: var(--bg-white);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-left: 2px solid var(--bg-white);
+    
+
+}
+
+.btn-custom{
+
+    color: var(--bg-black);
+    background: var(--bg-light-orange);
+    padding: 15px 30px;
+    border-radius: 20px;
+    margin-top: 20px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    align-items: center;
+    justify-content: center;
+    border: none;
+}
+
+.btn-custom:hover{
+
+background: var(--bg-orange);
+}
+
+.userHeight{
+    height: 90vh;
+}
+
+.card_arg_custom{
+    width: 300px;
+    height: 300px;
+
+}
+
+.heigth-custom{
+    width: 50%;
+    height: 500px;
+}
